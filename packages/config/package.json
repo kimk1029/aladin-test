@@ -1,0 +1,11 @@
+{
+  "name": "@aladin-test/config",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./eslint.js",
+  "scripts": {},
+  "devDependencies": {
+    "eslint-config-prettier": "^9.1.0"
+  }
+}
+
